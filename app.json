@@ -1,0 +1,17 @@
+{
+  "scheme": "acme",
+  "userInterfaceStyle": "automatic",
+  "orientation": "default",
+  "web": {
+    "output": "server"
+  },
+  "plugins": ["expo-router", "expo-video", "expo-web-browser"],
+  "name": "expo-css-demo",
+  "slug": "expo-css-demo",
+  "ios": {
+    "bundleIdentifier": "com.bacon.expo-css-demo"
+  },
+  "experiments": {
+    "reactCompiler": true
+  }
+}

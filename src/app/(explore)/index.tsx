@@ -1,4 +1,4 @@
-import { Image, Text, View, Pressable, Video } from "@/components/rn";
+import { Text, View, Pressable } from "@/components/rn";
 import { BodyScrollView } from "@/components/body-scroll-view";
 import { useState } from "react";
 import { cn } from "@/lib/utils";
@@ -18,14 +18,17 @@ export default function Page() {
             <Text className="text-sf-text text-lg font-semibold">
               Hello, Expo CSS!
             </Text>
-            <Text
+
+            <View
               className={cn(
-                "text-sf-text-2 text-sm transition-colors duration-300 ease-in-out",
+                "transition-colors duration-300 ease-in-out ",
                 open ? "bg-amber-300" : "bg-transparent"
               )}
             >
-              This is a demo of CSS variables in Expo.
-            </Text>
+              <Text className="text-sf-text-2 text-sm animate-pulse">
+                This is a demo of CSS variables in Expo.
+              </Text>
+            </View>
           </View>
         </View>
       </Pressable>

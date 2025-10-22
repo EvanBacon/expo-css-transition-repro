@@ -21,7 +21,7 @@ export default function Page() {
 
             <View
               className={cn(
-                "transition-colors duration-300 ease-in-out ",
+                "transition-colors duration-300 ease-in-out",
                 open ? "bg-amber-300" : "bg-transparent"
               )}
             >
